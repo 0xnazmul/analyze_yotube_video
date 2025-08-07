@@ -1,0 +1,132 @@
+[
+    {
+        "frame": 0,
+        "image": "output/frame_0.jpg",
+        "analysis": {
+            "feedback": {
+                "front_elbow_angle": 141.651094633903,
+                "spine_lean": 167.28134532597736,
+                "foot_placement_angle": 150.90972133079586,
+                "head_knee_alignment": 13.670257568359375
+            },
+            "scores": {
+                "footwork": 10,
+                "balance": 6,
+                "bat_swing": 8,
+                "head_position": 10,
+                "follow_through": 8
+            },
+            "comments": {
+                "footwork": "Good foot placement.",
+                "balance": "Try to maintain better posture.",
+                "bat_swing": "Swing seems fine (estimated).",
+                "head_position": "Good head alignment.",
+                "follow_through": "Follow-through looks adequate."
+            }
+        }
+    },
+    {
+        "frame": 1,
+        "image": "output/frame_1.jpg",
+        "analysis": {
+            "feedback": {
+                "front_elbow_angle": 145.64577097161225,
+                "spine_lean": 164.59612646580229,
+                "foot_placement_angle": 153.13506653810552,
+                "head_knee_alignment": 14.671600341796875
+            },
+            "scores": {
+                "footwork": 10,
+                "balance": 6,
+                "bat_swing": 8,
+                "head_position": 10,
+                "follow_through": 8
+            },
+            "comments": {
+                "footwork": "Good foot placement.",
+                "balance": "Try to maintain better posture.",
+                "bat_swing": "Swing seems fine (estimated).",
+                "head_position": "Good head alignment.",
+                "follow_through": "Follow-through looks adequate."
+            }
+        }
+    },
+    {
+        "frame": 2,
+        "image": "output/frame_2.jpg",
+        "analysis": {
+            "feedback": {
+                "front_elbow_angle": 130.81094270392552,
+                "spine_lean": 161.34388724892588,
+                "foot_placement_angle": 143.76568258800083,
+                "head_knee_alignment": 15.68402099609375
+            },
+            "scores": {
+                "footwork": 6,
+                "balance": 6,
+                "bat_swing": 8,
+                "head_position": 10,
+                "follow_through": 8
+            },
+            "comments": {
+                "footwork": "Foot angle can be improved.",
+                "balance": "Try to maintain better posture.",
+                "bat_swing": "Swing seems fine (estimated).",
+                "head_position": "Good head alignment.",
+                "follow_through": "Follow-through looks adequate."
+            }
+        }
+    },
+    {
+        "frame": 3,
+        "image": "output/frame_3.jpg",
+        "analysis": {
+            "feedback": {
+                "front_elbow_angle": 119.89023262517316,
+                "spine_lean": 159.11359905590635,
+                "foot_placement_angle": 151.81054989781939,
+                "head_knee_alignment": 17.725341796875
+            },
+            "scores": {
+                "footwork": 10,
+                "balance": 6,
+                "bat_swing": 8,
+                "head_position": 10,
+                "follow_through": 8
+            },
+            "comments": {
+                "footwork": "Good foot placement.",
+                "balance": "Try to maintain better posture.",
+                "bat_swing": "Swing seems fine (estimated).",
+                "head_position": "Good head alignment.",
+                "follow_through": "Follow-through looks adequate."
+            }
+        }
+    },
+    {
+        "frame": 4,
+        "image": "output/frame_4.jpg",
+        "analysis": {
+            "feedback": {
+                "front_elbow_angle": 73.62385013224437,
+                "spine_lean": 145.61516569841746,
+                "foot_placement_angle": 114.15819824606689,
+                "head_knee_alignment": 19.92974853515625
+            },
+            "scores": {
+                "footwork": 6,
+                "balance": 6,
+                "bat_swing": 8,
+                "head_position": 10,
+                "follow_through": 8
+            },
+            "comments": {
+                "footwork": "Foot angle can be improved.",
+                "balance": "Try to maintain better posture.",
+                "bat_swing": "Swing seems fine (estimated).",
+                "head_position": "Good head alignment.",
+                "follow_through": "Follow-through looks adequate."
+            }
+        }
+    }
+]
